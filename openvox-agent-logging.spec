@@ -52,7 +52,7 @@ else  # upgrade
 fi
 
 %changelog
-* Mon Aug 03 2023 Lennart Betz <lbetz@prefork.de> - 2.4.0-1
+* Mon Aug 03 2026 Lennart Betz <lbetz@prefork.de> - 2.4.0-1
 - Release 2.4.0
 * Fri Aug 30 2024 Lennart Betz <lennart.betz@netways.de> - 2.3.1-1
 - Release 2.3.1
