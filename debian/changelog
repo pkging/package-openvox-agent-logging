@@ -1,0 +1,11 @@
+openvox-agent-logging (2.4.0-1) stable; urgency=low
+
+  * Release 2.4.0
+
+ -- Lennart Betz <lbetz@prefork.de>  Mon, 03 Aug 2026 20:49:19 +0100
+
+puppet-agent-logging (2.3.1-1) stable; urgency=low
+
+  * Release 2.3.1
+
+ -- Lennart Betz <lennart.betz@netways.de>  Sat, 31 Aug 2024 15:41:19 +0200

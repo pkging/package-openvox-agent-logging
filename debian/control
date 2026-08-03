@@ -1,0 +1,25 @@
+Source: openvox-agent-logging
+Section: admin
+Priority: optional
+Maintainer: Lennart Betz <lbetz@prefork.de>
+Build-Depends: debhelper (>= 11)
+Standards-Version: 4.1.3
+Homepage: https://rubygems.org/gems/logging
+
+Package: openvox-agent-logging
+Architecture: all
+Depends: ${misc:Depends},
+         openvox-agent (>= 8.0.0), openvox-agent (<< 9.0.0),
+         openvox-agent-little-plugger (>= 1.1.0), openvox-agent-little-plugger (<< 2.0.0)
+Description: Logging is a flexible logging library for use in Ruby programs based
+ on the design of Java's log4j library. It features a hierarchical logging system,
+ custom level names, multiple output destinations per log event, custom
+ formatting, and more.
+
+Package: puppet-agent-logging
+Architecture: all
+Section: oldlibs
+Priority: optional
+Depends: ${misc:Depends}, openvox-agent-logging (= ${binary:Version})
+Description: transitional package for openvox-agent-logging
+ This package can be safely removed after the upgrade.
