@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PKG_NAME="openvox-agent-clamp"
+PKG_NAME="openvox-agent-logging"
 GEM_BIN="/opt/puppetlabs/puppet/bin/gem"
 
 fail() {
@@ -20,8 +20,8 @@ fi
 
 [ -x "$GEM_BIN" ] || fail "$GEM_BIN is missing or not executable"
 
-"$GEM_BIN" list '^clamp$' -i >/dev/null 2>&1 || fail "Ruby gem 'clamp' is not installed"
+"$GEM_BIN" list '^logging$' -i >/dev/null 2>&1 || fail "Ruby gem 'logging' is not installed"
 
-"$GEM_BIN" info clamp >/dev/null 2>&1 || fail "Ruby gem 'clamp' is not queryable"
+"$GEM_BIN" info logging >/dev/null 2>&1 || fail "Ruby gem 'logging' is not queryable"
 
-echo "Smoke test passed: package and clamp gem are installed"
+echo "Smoke test passed: package and logging gem are installed"
